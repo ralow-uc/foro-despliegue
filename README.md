@@ -168,6 +168,7 @@ Con las cuatro imágenes construidas desde el código
 | Variable | Dónde | Para qué |
 |---|---|---|
 | `SPRING_PROFILES_ACTIVE` | Render (grupo) | `oracle` |
+| `TZ` | Render (grupo) | `America/Santiago`: las fechas se envían sin zona, así que la JVM usa la hora de Chile, como en local |
 | `ORACLE_JDBC_URL` | Render (grupo) | Descriptor de conexión de `fullstack3_tp` |
 | `ORACLE_USER` / `ORACLE_PASSWORD` | Render (grupo) · `.env` | Esquema `FORO` |
 | `JAVA_OPTS` | Render (grupo) | Memoria de la JVM y Wallet en base64 |
