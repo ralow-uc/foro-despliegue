@@ -22,6 +22,11 @@ envVarGroups:
     envVars:
       - key: SPRING_PROFILES_ACTIVE
         value: oracle
+      # Las fechas se guardan y se envian sin zona (LocalDateTime): la JVM tiene
+      # que usar la hora de Chile, como en local, para que el frontend las
+      # muestre bien ("hace 5 minutos" y no "en 3 horas").
+      - key: TZ
+        value: America/Santiago
       - key: ORACLE_USER
         value: FORO
       - key: ORACLE_JDBC_URL
