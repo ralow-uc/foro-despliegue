@@ -29,6 +29,11 @@ envVarGroups:
         value: America/Santiago
       - key: ORACLE_USER
         value: FORO
+      # CORS: el navegador solo deja que el frontend publico llame a las APIs
+      # si su origen esta permitido. Va aqui (y no a mano en el panel) para
+      # que un "Manual sync" del Blueprint no lo borre.
+      - key: FORO_CORS_ORIGENES
+        value: https://foro-web-q4en.onrender.com,http://localhost:*
       - key: ORACLE_JDBC_URL
         sync: false
       - key: ORACLE_PASSWORD
